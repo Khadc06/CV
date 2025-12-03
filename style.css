@@ -1,0 +1,105 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+/* HEADER */
+.hero-section {
+    background: linear-gradient(to right, #1e3c72, #2a5298);
+    color: #fff;
+    padding: 60px 20px;
+}
+
+.hero-section h1 {
+    font-size: 45px;
+    font-weight: 700;
+}
+
+/* SECTION TITLE */
+.section {
+    margin-top: 50px;
+    margin-bottom: 50px;
+}
+
+/* LIST */
+.info-list li {
+    list-style: none;
+    font-size: 17px;
+    margin-bottom: 8px;
+}
+
+.info-list i {
+    color: #2a5298;
+    margin-right: 8px;
+}
+
+/* Avatar bên phải */
+.avatar-right {
+    width: 230px;
+    height: 230px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 6px solid #2a5298;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.25);
+    transition: 0.3s;
+}
+
+.avatar-right:hover {
+    transform: scale(1.05);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .avatar-right {
+        width: 160px;
+        height: 160px;
+        margin-top: 20px;
+    }
+}
+
+/* Project Box */
+.project-box {
+    border: 1px solid #ccc;
+    padding: 18px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+    transition: 0.3s;
+}
+
+.project-box:hover {
+    background: #edf3ff;
+    transform: translateY(-5px);
+}
+
+/* FOOTER */
+.footer {
+    padding: 20px;
+    background: #2a5298;
+    color: white;
+}
+
+/* ANIMATION */
+.fade-in {
+    opacity: 0;
+    animation: fadeIn 1s forwards;
+}
+
+.delay1 {
+    animation-delay: 0.4s;
+}
+
+.fade-in-up {
+    opacity: 0;
+    transform: translateY(40px);
+    animation: fadeInUp 1s forwards;
+}
+
+@keyframes fadeIn {
+    to { opacity: 1; }
+}
+
+@keyframes fadeInUp {
+    to { opacity: 1; transform: translateY(0); }
+}
